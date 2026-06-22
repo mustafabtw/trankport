@@ -2,7 +2,7 @@
   "name": "Trankport",
   "short_name": "Trankport",
   "description": "Ankara Başkentray Canlı Takip",
-  "start_url": "/",
+  "start_url": "/trankport/index.html",
   "display": "standalone",
   "background_color": "#F8F9FA",
   "theme_color": "#FF3B30",
